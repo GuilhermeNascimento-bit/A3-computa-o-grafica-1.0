@@ -1,0 +1,160 @@
+
+╔════════════════════════════════════════════════════════════════════╗
+║       INSTRUÇÕES PARA PREPARAR O ZIP DE ENTREGA                   ║
+╚════════════════════════════════════════════════════════════════════╝
+
+Para preparar o projeto para entrega conforme solicitado:
+
+═══════════════════════════════════════════════════════════════════
+
+1️⃣ CRIAR PASTA PRINCIPAL:
+
+   Crie uma pasta com o nome do seu projeto:
+
+   projeto_opengl_nomes_integrantes/
+
+   Exemplo:
+   projeto_opengl_joao_maria_pedro/
+
+═══════════════════════════════════════════════════════════════════
+
+2️⃣ COPIAR OS ARQUIVOS:
+
+   Coloque os seguintes arquivos na pasta:
+
+   📂 projeto_opengl_nomes_integrantes/
+   │
+   ├── 📋 main.py
+   ├── 📋 camera.py
+   ├── 📋 terrain.py
+   ├── 📋 lighting.py
+   ├── 📋 models.py
+   ├── 📋 utils.py
+   │
+   ├── 🌐 terrain.vert
+   ├── 🌐 terrain.frag
+   ├── 🌐 model.vert
+   ├── 🌐 model.frag
+   │
+   ├── 📄 requirements.txt
+   ├── 📄 README.md
+   ├── 📄 documentacao_projeto.pdf
+   │
+   └── 📁 assets/ (OPCIONAL para Fase 2)
+       └── 📁 models/
+           ├── character_1.fbx
+           ├── character_2.fbx
+           ├── character_3.fbx
+           └── character_4.fbx
+
+═══════════════════════════════════════════════════════════════════
+
+3️⃣ EDITAR DOCUMENTAÇÃO:
+
+   ⚠️ IMPORTANTE: Abra o PDF e preencha os campos:
+
+   - Nomes dos integrantes do grupo (máximo 3)
+   - Qualquer informação adicional necessária
+
+═══════════════════════════════════════════════════════════════════
+
+4️⃣ COMPACTAR EM ZIP:
+
+   Opção A - Windows:
+   ━━━━━━━━━━━━━━━━━━
+   1. Clique com botão direito na pasta
+   2. Selecione "Enviar para" → "Pasta compactada"
+   3. Renomeie para: projeto_opengl_nomes_integrantes.zip
+
+   Opção B - Linux/Mac:
+   ━━━━━━━━━━━━━━━━━━
+   $ zip -r projeto_opengl_nomes_integrantes.zip projeto_opengl_nomes_integrantes/
+
+   Opção C - Python:
+   ━━━━━━━━━━━━━━━━━━
+   import shutil
+   shutil.make_archive('projeto_opengl_nomes_integrantes', 'zip', 
+                       '.', 'projeto_opengl_nomes_integrantes')
+
+═══════════════════════════════════════════════════════════════════
+
+5️⃣ VERIFICAÇÃO FINAL:
+
+   Antes de submeter, verifique:
+
+   ☑ Nome dos integrantes no PDF preenchido
+   ☑ Todos os 6 arquivos .py presentes
+   ☑ Todos os 4 arquivos .vert/.frag presentes
+   ☑ requirements.txt incluído
+   ☑ README.md incluído
+   ☑ documentacao_projeto.pdf incluído
+   ☑ ZIP criado com nome apropriado
+
+   Teste executando em uma máquina limpa:
+   ☑ pip install -r requirements.txt
+   ☑ python main.py (funciona sem erros)
+
+═══════════════════════════════════════════════════════════════════
+
+6️⃣ TAMANHO ESPERADO DO ZIP:
+
+   Sem modelos FBX: ~500KB
+   Com modelos FBX (4 × 5MB): ~20-30MB
+
+   Se o ZIP ficar muito grande, pode usar:
+   - Compressão máxima
+   - Remover modelos FBX (deixar instrução de download)
+
+═══════════════════════════════════════════════════════════════════
+
+📋 CHECKLIST FINAL ANTES DE SUBMETER:
+
+   ☑ Todos os arquivos necessários presentes
+   ☑ PDF preenchido com nomes
+   ☑ Projeto testado e funcionando
+   ☑ ZIP criado com nome claro
+   ☑ Arquivo ZIP pode ser extraído sem erros
+   ☑ main.py executa sem exceções
+   ☑ Terreno aparece corretamente
+   ☑ Cubos aparecem espalhados
+   ☑ Câmera FPS funciona (WASD + Mouse)
+   ☑ Dia/noite funciona (espere 2-3 minutos)
+
+═══════════════════════════════════════════════════════════════════
+
+🎯 EXEMPLO DE ESTRUTURA FINAL:
+
+projeto_opengl_joao_maria_pedro.zip
+│
+├── projeto_opengl_joao_maria_pedro/
+│   ├── main.py
+│   ├── camera.py
+│   ├── terrain.py
+│   ├── lighting.py
+│   ├── models.py
+│   ├── utils.py
+│   ├── terrain.vert
+│   ├── terrain.frag
+│   ├── model.vert
+│   ├── model.frag
+│   ├── requirements.txt
+│   ├── README.md
+│   ├── documentacao_projeto.pdf
+│   └── assets/
+│       └── models/
+│           └── [FBX files - OPCIONAL]
+
+═══════════════════════════════════════════════════════════════════
+
+✨ PRONTO PARA ENTREGAR! ✨
+
+═══════════════════════════════════════════════════════════════════
+
+Qualquer dúvida sobre os arquivos:
+
+1. requirements.txt - Lista TODAS as bibliotecas necessárias
+2. README.md - Instruções rápidas de como usar
+3. documentacao_projeto.pdf - Documentação técnica completa
+4. Código - Bem comentado e estruturado
+
+═══════════════════════════════════════════════════════════════════
